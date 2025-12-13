@@ -36,7 +36,7 @@ A collection of **commonly used C++ algorithm and data structure templates** for
 │ └── 
 ├── DP/
 │ ├── knapsack.cpp
-│ └── lcs.cpp
+│ └──   
 │
 ├── Math/
 │ ├── gcd_lcm.cpp
@@ -52,7 +52,7 @@ A collection of **commonly used C++ algorithm and data structure templates** for
 
 ```bash
 git clone https://github.com/yourusername/cpp-algo-templates.git
-cd cpp-algo-templates
+cd Tempalte
 ```
 Open the required template file in your favorite IDE or text editor.
 
